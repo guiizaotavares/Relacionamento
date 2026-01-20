@@ -1,26 +1,95 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --background: #ffffff;
+    --foreground: #171717;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+    --font-poppins: var(--font-poppins);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+    scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-poppins);
+}
+
+.footer-vendas {
+    background: linear-gradient(135deg, #ff9fcf, #b3005a);
+    padding: 100px 20px;
+    color: #fff;
+}
+
+.footer-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.footer-text p {
+    max-width: 420px;
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+.footer-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-footer {
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-whats {
+    background: #25d366;
+    color: #000000;
+}
+
+.btn-insta {
+    background: #fff;
+    color: #000000;
+}
+
+.btn-topo {
+    background: #fff;
+    color: #000000;
+}
+
+.btn-footer:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.footer-brand h3 {
+    font-size: 2rem;
+}
+
+.footer-brand span {
+    font-size: 0.9rem;
+    opacity: 0.8;
 }
